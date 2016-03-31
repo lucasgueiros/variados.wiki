@@ -4,4 +4,4 @@ Este repositório contem vários projetos que você pode usar no seu curso. Copi
 
 |Nome da pasta | Web | BD  | Threads | Redes | JSF | JSP | Servlets | Primefaces | Hibernate |
 |--------------|-----|-----|---------|-------|-----|-----|----------|------------|-----------|
-| batepapo     | não | não | sim     | sim   | não | não | não      | não        |           | 
+| batepapo     | não | não | sim     | sim   | não | não | não      | não        |  não      | 
